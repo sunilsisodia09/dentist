@@ -1,0 +1,42 @@
+/* Remove large empty space below navbar */
+
+.hero-section {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.hero-inner {
+  min-height: 0 !important;
+  height: auto !important;
+  padding-top: 15px !important;
+  padding-bottom: 10px !important;
+  align-items: flex-start !important;
+}
+
+.hero-copy {
+  margin: 0 !important;
+  padding-top: 0 !important;
+  align-self: flex-start !important;
+}
+
+.hero-copy .eyebrow {
+  margin-top: 0 !important;
+  margin-bottom: 12px !important;
+}
+
+.hero-copy h1 {
+  margin-top: 0 !important;
+}
+
+.hero-bottom {
+  margin-top: 10px !important;
+}
+
+@media (max-width: 768px) {
+  .hero-inner {
+    padding-top: 10px !important;
+    padding-bottom: 5px !important;
+  }
+}

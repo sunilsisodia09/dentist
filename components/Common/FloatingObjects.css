@@ -1,0 +1,269 @@
+
+.floating-objects {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  isolation: isolate;
+}
+
+/* Glass Orbs */
+
+.orb {
+  position: absolute;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 28% 25%,
+      rgba(255, 255, 255, 0.95),
+      rgba(139, 226, 214, 0.28) 35%,
+      rgba(22, 143, 130, 0.12) 70%,
+      rgba(255, 255, 255, 0.05)
+    );
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  box-shadow:
+    inset -10px -12px 25px rgba(17, 95, 87, 0.08),
+    inset 8px 8px 20px rgba(255, 255, 255, 0.45),
+    0 15px 45px rgba(14, 92, 83, 0.10);
+  animation: orbFloat 9s ease-in-out infinite;
+}
+
+.orb-highlight {
+  position: absolute;
+  top: 17%;
+  left: 19%;
+  width: 25%;
+  height: 15%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  filter: blur(5px);
+  transform: rotate(-35deg);
+}
+
+.orb-inner {
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.orb-one {
+  width: 180px;
+  height: 180px;
+  top: 12%;
+  right: 8%;
+  animation-duration: 10s;
+}
+
+.orb-two {
+  width: 95px;
+  height: 95px;
+  left: 9%;
+  bottom: 17%;
+  opacity: 0.75;
+  animation-delay: -3s;
+  animation-duration: 8s;
+}
+
+.orb-three {
+  width: 55px;
+  height: 55px;
+  right: 32%;
+  bottom: 12%;
+  opacity: 0.65;
+  animation-delay: -5s;
+  animation-duration: 7s;
+}
+
+/* Floating Rings */
+
+.floating-ring {
+  position: absolute;
+  display: block;
+  border: 1px solid rgba(22, 143, 130, 0.22);
+  border-radius: 50%;
+  animation: ringFloat 12s ease-in-out infinite;
+}
+
+.ring-one {
+  width: 230px;
+  height: 230px;
+  top: 5%;
+  left: 18%;
+}
+
+.ring-two {
+  width: 130px;
+  height: 130px;
+  right: 14%;
+  bottom: 10%;
+  border-color: rgba(255, 255, 255, 0.35);
+  animation-delay: -5s;
+}
+
+/* Dots */
+
+.floating-dot {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #55c8b7;
+  box-shadow: 0 0 18px rgba(85, 200, 183, 0.6);
+  animation: dotPulse 4s ease-in-out infinite;
+}
+
+.dot-one {
+  top: 25%;
+  left: 35%;
+}
+
+.dot-two {
+  right: 22%;
+  top: 58%;
+  width: 6px;
+  height: 6px;
+  animation-delay: -1s;
+}
+
+.dot-three {
+  bottom: 24%;
+  left: 48%;
+  width: 7px;
+  height: 7px;
+  animation-delay: -2s;
+}
+
+/* Crosses */
+
+.floating-cross {
+  position: absolute;
+  color: rgba(22, 143, 130, 0.5);
+  font-size: 27px;
+  font-weight: 300;
+  animation: crossFloat 6s ease-in-out infinite;
+}
+
+.cross-one {
+  top: 18%;
+  left: 52%;
+}
+
+.cross-two {
+  right: 12%;
+  bottom: 28%;
+  animation-delay: -3s;
+}
+
+/* Animations */
+
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(0, -25px, 0) rotate(8deg);
+  }
+}
+
+@keyframes ringFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(12deg);
+  }
+}
+
+@keyframes dotPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+  }
+}
+
+@keyframes crossFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .orb-one {
+    width: 115px;
+    height: 115px;
+    right: 4%;
+  }
+
+  .orb-two {
+    width: 65px;
+    height: 65px;
+  }
+
+  .orb-three {
+    width: 40px;
+    height: 40px;
+  }
+
+  .ring-one {
+    width: 140px;
+    height: 140px;
+    left: 5%;
+  }
+
+  .ring-two {
+    width: 85px;
+    height: 85px;
+  }
+
+  .cross-one {
+    left: 42%;
+  }
+}
+
+@media (max-width: 480px) {
+  .orb-one {
+    width: 85px;
+    height: 85px;
+  }
+
+  .ring-one {
+    width: 100px;
+    height: 100px;
+  }
+
+  .floating-cross {
+    font-size: 20px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-objects *,
+  .floating-objects *::before,
+  .floating-objects *::after {
+    animation: none !important;
+  }
+}
