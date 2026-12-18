@@ -1,63 +1,263 @@
 
+/* =========================================
+   FLOATING CONTACT BUTTONS
+   Bharat Dental Hospital
+========================================= */
+
 .floating-contact {
   position: fixed;
-  right: 22px;
-  top: 50%;
-  bottom: auto;
-  left: auto;
-  transform: translateY(-50%);
+  right: 24px;
+  bottom: 28px;
+  z-index: 9999;
 
-  z-index: 99999;
   display: flex;
   flex-direction: column;
-  flex-wrap: nowrap;
   align-items: center;
-  justify-content: center;
   gap: 14px;
 
-  width: auto;
+  pointer-events: none;
 }
 
+/* Common Button Styling */
+
 .floating-contact a {
-  width: 54px;
-  height: 54px;
-  min-width: 54px;
-  flex: 0 0 54px;
+  width: 58px;
+  height: 58px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
   border-radius: 50%;
-  color: #fff;
+  color: #ffffff;
   text-decoration: none;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease;
+
+  pointer-events: auto;
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.18),
+    0 3px 8px rgba(0, 0, 0, 0.10);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+
+  -webkit-tap-highlight-color: transparent;
 }
 
-.floating-contact .floating-call {
-  background: #168f82;
+/* Call Button */
+
+.floating-call {
+  background: linear-gradient(
+    135deg,
+    #168f82,
+    #08776d
+  );
+
+  animation: floatingCallPulse 3s ease-in-out infinite;
 }
 
-.floating-contact .floating-whatsapp {
-  background: #25D366;
+.floating-call:hover {
+  background: linear-gradient(
+    135deg,
+    #08776d,
+    #055b54
+  );
+
+  transform: translateY(-5px) scale(1.08);
+
+  box-shadow:
+    0 12px 30px rgba(22, 143, 130, 0.35);
 }
 
-.floating-contact a:hover {
-  transform: scale(1.1);
+/* WhatsApp Button */
+
+.floating-whatsapp {
+  background: linear-gradient(
+    135deg,
+    #25d366,
+    #128c7e
+  );
+
+  animation: floatingWhatsAppPulse 3s ease-in-out infinite;
+  animation-delay: 0.5s;
 }
 
-@media (max-width: 600px) {
+.floating-whatsapp:hover {
+  background: linear-gradient(
+    135deg,
+    #20bd5a,
+    #087d70
+  );
+
+  transform: translateY(-5px) scale(1.08);
+
+  box-shadow:
+    0 12px 30px rgba(37, 211, 102, 0.35);
+}
+
+/* Icon Styling */
+
+.floating-contact svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 2.3;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Pulse Animations */
+
+@keyframes floatingCallPulse {
+  0%, 100% {
+    box-shadow:
+      0 8px 25px rgba(0, 0, 0, 0.18),
+      0 0 0 0 rgba(22, 143, 130, 0.35);
+  }
+
+  50% {
+    box-shadow:
+      0 8px 25px rgba(0, 0, 0, 0.18),
+      0 0 0 9px rgba(22, 143, 130, 0);
+  }
+}
+
+@keyframes floatingWhatsAppPulse {
+  0%, 100% {
+    box-shadow:
+      0 8px 25px rgba(0, 0, 0, 0.18),
+      0 0 0 0 rgba(37, 211, 102, 0.35);
+  }
+
+  50% {
+    box-shadow:
+      0 8px 25px rgba(0, 0, 0, 0.18),
+      0 0 0 9px rgba(37, 211, 102, 0);
+  }
+}
+
+/* Large Desktop */
+
+@media (min-width: 1440px) {
   .floating-contact {
-    right: 12px;
-    top: 50%;
+    right: 32px;
+    bottom: 35px;
+    gap: 16px;
+  }
+
+  .floating-contact a {
+    width: 64px;
+    height: 64px;
+  }
+
+  .floating-contact svg {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+/* Laptop */
+
+@media (max-width: 1200px) {
+  .floating-contact {
+    right: 20px;
+    bottom: 24px;
+  }
+
+  .floating-contact a {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .floating-contact {
+    right: 16px;
+    bottom: 22px;
     gap: 12px;
   }
 
   .floating-contact a {
-    width: 46px;
-    height: 46px;
-    min-width: 46px;
-    flex-basis: 46px;
+    width: 51px;
+    height: 51px;
+  }
+
+  .floating-contact svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .floating-contact {
+    right: 13px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    gap: 11px;
+  }
+
+  .floating-contact a {
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+  }
+
+  .floating-contact svg {
+    width: 21px;
+    height: 21px;
+    stroke-width: 2.4;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+  .floating-contact {
+    right: 10px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    gap: 9px;
+  }
+
+  .floating-contact a {
+    width: 43px;
+    height: 43px;
+  }
+
+  .floating-contact svg {
+    width: 19px;
+    height: 19px;
+  }
+}
+
+/* Touch Devices */
+
+@media (hover: none) {
+  .floating-contact a:hover {
+    transform: none;
+  }
+
+  .floating-contact a:active {
+    transform: scale(0.92);
+  }
+}
+
+/* Keyboard Accessibility */
+
+.floating-contact a:focus-visible {
+  outline: 3px solid #ffc107;
+  outline-offset: 4px;
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-contact a {
+    animation: none !important;
+    transition: none !important;
   }
 }
