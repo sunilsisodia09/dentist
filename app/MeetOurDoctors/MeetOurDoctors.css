@@ -1,0 +1,449 @@
+
+.meet-doctors-section {
+  padding: 100px 0;
+  background: #f7f9fc;
+  overflow: hidden;
+}
+
+.meet-doctors-heading,
+.specialist-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 55px;
+}
+
+.meet-doctors-heading h2,
+.specialist-heading h2 {
+  font-size: clamp(34px, 4vw, 49px);
+  color: #102b49;
+  font-weight: 800;
+  margin: 14px 0;
+}
+
+.meet-doctors-heading h2 span,
+.specialist-heading h2 span {
+  color: #c49a51;
+}
+
+.meet-doctors-heading p,
+.specialist-heading p {
+  color: #66758a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.lead-doctor-card {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 55px rgba(16, 43, 73, 0.09);
+  margin-bottom: 100px;
+}
+
+.lead-doctor-visual {
+  min-height: 480px;
+  background: linear-gradient(145deg, #102b49, #1d456d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 35px;
+}
+
+.lead-doctor-avatar {
+  width: 230px;
+  height: 230px;
+  border: 2px solid rgba(255,255,255,.5);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #fff;
+  background: rgba(255,255,255,.07);
+}
+
+.lead-doctor-avatar span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.lead-doctor-experience {
+  position: absolute;
+  bottom: 30px;
+  right: 25px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #c49a51;
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+}
+
+.lead-doctor-experience strong,
+.lead-doctor-experience small {
+  display: block;
+}
+
+.lead-doctor-experience small {
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.lead-doctor-content {
+  padding: 55px 50px;
+}
+
+.lead-doctor-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b68b43;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.lead-doctor-content h3 {
+  font-size: clamp(30px, 3vw, 40px);
+  color: #102b49;
+  margin: 18px 0 12px;
+}
+
+.lead-doctor-qualification,
+.lead-doctor-experience-text {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b68b43;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.lead-doctor-experience-text {
+  color: #53677e;
+  font-size: 14px;
+}
+
+.lead-doctor-content > p {
+  color: #64748b;
+  line-height: 1.9;
+  margin: 22px 0;
+}
+
+.invisalign-provider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #102b49;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.invisalign-provider svg {
+  color: #c49a51;
+}
+
+.lead-doctor-specialties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 25px 0;
+}
+
+.lead-doctor-specialties span {
+  padding: 9px 13px;
+  border-radius: 30px;
+  background: #f1f4f8;
+  color: #344b64;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.meet-doctor-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 23px;
+  background: #102b49;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 700;
+  transition: .3s ease;
+}
+
+.meet-doctor-button:hover {
+  background: #c49a51;
+  transform: translateY(-3px);
+}
+
+.specialist-heading {
+  margin-bottom: 45px;
+}
+
+.specialist-doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.specialist-doctor-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e9edf3;
+  transition: .35s ease;
+}
+
+.specialist-doctor-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 18px 40px rgba(16,43,73,.11);
+  border-color: #c49a51;
+}
+
+.specialist-card-top {
+  position: relative;
+  background: #102b49;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.specialist-number {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  color: rgba(255,255,255,.35);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.specialist-doctor-avatar {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border: 2px solid #c49a51;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.specialist-role {
+  color: #e7c17c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.specialist-card-content {
+  padding: 25px;
+}
+
+.specialist-card-content h3 {
+  font-size: 21px;
+  color: #102b49;
+  margin-bottom: 17px;
+}
+
+.specialist-qualification,
+.specialist-experience {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 11px;
+}
+
+.specialist-qualification svg,
+.specialist-experience svg {
+  color: #bd9148;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.specialist-card-content > p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #64748b;
+  min-height: 76px;
+  margin: 19px 0;
+}
+
+.specialist-card-footer {
+  border-top: 1px solid #edf0f4;
+  padding-top: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.specialist-card-footer span {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #102b49;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.specialist-card-footer span svg {
+  color: #bd9148;
+}
+
+.specialist-card-footer a {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #102b49;
+  color: #fff;
+  transition: .3s;
+}
+
+.specialist-card-footer a:hover {
+  background: #c49a51;
+  transform: rotate(45deg);
+}
+
+.specialist-care-banner {
+  margin-top: 80px;
+  background: #102b49;
+  border-radius: 18px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 25px;
+  align-items: center;
+  color: #fff;
+}
+
+.specialist-care-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.1);
+  color: #e5bd75;
+}
+
+.specialist-care-content > span {
+  color: #e5bd75;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.specialist-care-content h2 {
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.specialist-care-content p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #d0dbe7;
+}
+
+.specialist-care-banner > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 20px;
+  border-radius: 7px;
+  background: #c49a51;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: .3s;
+}
+
+.specialist-care-banner > a:hover {
+  background: #fff;
+  color: #102b49;
+}
+
+@media (max-width: 1000px) {
+  .specialist-doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lead-doctor-content {
+    padding: 35px;
+  }
+
+  .specialist-care-banner {
+    grid-template-columns: auto 1fr;
+  }
+
+  .specialist-care-banner > a {
+    grid-column: 2;
+    width: fit-content;
+  }
+}
+
+@media (max-width: 700px) {
+  .meet-doctors-section {
+    padding: 65px 0;
+  }
+
+  .lead-doctor-card {
+    grid-template-columns: 1fr;
+    margin-bottom: 65px;
+  }
+
+  .lead-doctor-visual {
+    min-height: 300px;
+  }
+
+  .lead-doctor-avatar {
+    width: 175px;
+    height: 175px;
+  }
+
+  .lead-doctor-content {
+    padding: 30px 23px;
+  }
+
+  .specialist-doctors-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .specialist-card-content > p {
+    min-height: auto;
+  }
+
+  .specialist-care-banner {
+    grid-template-columns: 1fr;
+    padding: 27px 22px;
+    gap: 18px;
+  }
+
+  .specialist-care-banner > a {
+    grid-column: auto;
+    width: fit-content;
+  }
+
+  .specialist-care-content h2 {
+    font-size: 22px;
+  }
+}

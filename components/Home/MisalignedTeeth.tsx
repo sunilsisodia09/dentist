@@ -1,0 +1,3 @@
+import SectionHeading from "@/components/Common/SectionHeading";
+const issues = ["Crowded teeth","Gaps between teeth","Overbite and underbite","Crossbite concerns"];
+export default function MisalignedTeeth() { return <section className="section pale-section"><div className="container"><SectionHeading eyebrow="A PERSONALIZED PLAN" title="A smile journey that starts with understanding" text="An orthodontic consultation helps identify your needs and discuss suitable options."/><div className="issue-grid">{issues.map((item,i)=><div className="issue-card" key={item}><span>0{i+1}</span><h3>{item}</h3><p>Assessment and treatment recommendations tailored to your dental needs.</p></div>)}</div></div></section>; }

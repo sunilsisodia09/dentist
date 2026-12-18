@@ -1,0 +1,1 @@
+CMS content is created automatically in /data/cms-content.json when the first admin item is saved.
