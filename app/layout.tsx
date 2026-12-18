@@ -3,10 +3,7 @@ import type { Metadata } from "next";
 import { Inter, DM_Sans } from "next/font/google";
 
 import Navbar from "@/components/Navbar/Navbar";
-<<<<<<< HEAD
 
-=======
->>>>>>> 7c74c52edd226b02790e3b95d2996060de8b0fd3
 import Footer from "@/components/Footer/Footer";
 import FloatingContact from "@/components/Common/FloatingContact";
 import { clinic } from "@/data/clinic";
