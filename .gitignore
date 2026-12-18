@@ -5,6 +5,9 @@ build
 .env*
 !.env.example
 .DS_Store
+<<<<<<< HEAD
 
 # Admin content store (contains website-managed content)
 /data/cms-content.json
+=======
+>>>>>>> 7c74c52edd226b02790e3b95d2996060de8b0fd3

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿import { FlatCompat } from "@eslint/eslintrc";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -28,3 +29,10 @@ export default [
     ],
   },
 ];
+=======
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+export default defineConfig([...nextVitals, ...nextTs, globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"])]);
+>>>>>>> 7c74c52edd226b02790e3b95d2996060de8b0fd3

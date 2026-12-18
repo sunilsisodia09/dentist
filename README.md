@@ -16,6 +16,7 @@ Open http://localhost:3000.
 - Replace images in `public/images/`.
 - Add your own `.glb` model to `public/models/` if you want to use a custom 3D tooth.
 - The appointment API currently validates and acknowledges a submission only. Connect an email/CRM/database provider before using it in production.
+<<<<<<< HEAD
 
 ## Secure admin panel
 
@@ -29,3 +30,5 @@ The admin portal is available at `/admin`. It uses server-side credentials from 
 **Storage/deployment note:** this starter CMS stores records in `data/cms-content.json` on the server filesystem. It is suitable for a persistent Node.js host with write access to the project data directory. It is not durable on serverless/ephemeral deployments (such as standard Vercel functions) or multiple instances. For those deployments, connect a persistent database (MongoDB/Atlas, PostgreSQL, etc.) and object storage for uploaded media. The current panel stores image/video URLs; it does not upload files itself.
 
 The public read endpoints are `/api/content/testimonials`, `/api/content/blogs`, `/api/content/videos`, `/api/content/gallery`, `/api/content/doctors`, `/api/content/faqs`, and `/api/content/homepage`. Existing hard-coded website sections still need to be switched to these endpoints before admin changes automatically replace their current displayed content.
+=======
+>>>>>>> 7c74c52edd226b02790e3b95d2996060de8b0fd3
