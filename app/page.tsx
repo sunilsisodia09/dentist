@@ -18,7 +18,7 @@ export default function HomePage() {
       <MisalignedTeeth />
       <BeforeAfter />
       <AlignerComparison />
-      <PatientReviews />
+      {/* <PatientReviews /> */}
       <TreatmentEnquiry />
       <TreatmentsSection />
       <CMSSections />

@@ -1,32 +1,32 @@
 
 "use client";
 
-import { FaPhoneAlt, FaWhatsapp } from "react-icons/fa";
+import { Phone, MessageCircle } from "lucide-react";
 import "./FloatingContact.css";
 
 export default function FloatingContact() {
   const phone = "7088677608";
 
   return (
-    <div className="bdh-floating-contact">
+    <div className="floating-contact">
       <a
         href={`tel:${phone}`}
-        className="bdh-floating-call"
+        className="floating-call"
         aria-label="Call Bharat Dental Hospital"
         title="Call Us"
       >
-        <FaPhoneAlt />
+        <Phone size={23} />
       </a>
 
       <a
         href={`https://wa.me/91${phone}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="bdh-floating-whatsapp"
+        className="floating-whatsapp"
         aria-label="WhatsApp Bharat Dental Hospital"
         title="WhatsApp Us"
       >
-        <FaWhatsapp />
+        <MessageCircle size={24} />
       </a>
     </div>
   );
